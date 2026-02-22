@@ -1,0 +1,11 @@
+D:\c#\tic-tac\obj\Debug\tic-tac.csproj.AssemblyReference.cache
+D:\c#\tic-tac\obj\Debug\tic_tac.Form1.resources
+D:\c#\tic-tac\obj\Debug\tic_tac.Properties.Resources.resources
+D:\c#\tic-tac\obj\Debug\tic-tac.csproj.GenerateResource.cache
+D:\c#\tic-tac\obj\Debug\tic-tac.csproj.CoreCompileInputs.cache
+D:\c#\tic-tac\bin\Debug\tic-tac.exe.config
+D:\c#\tic-tac\bin\Debug\tic-tac.exe
+D:\c#\tic-tac\bin\Debug\tic-tac.pdb
+D:\c#\tic-tac\obj\Debug\tic-tac.exe
+D:\c#\tic-tac\obj\Debug\tic-tac.pdb
+D:\c#\tic-tac\obj\Debug\tic-tac.exe.config
